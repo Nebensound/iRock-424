@@ -16,13 +16,9 @@
     "variant": "STM32L0xx/L072R(B-Z)T_L073R(B-Z)T_L083R(B-Z)T"
   },
   "debug": {
-    "default_tools": [
-      "stlink"
-    ],
+    "default_tools": ["stlink"],
     "jlink_device": "STM32L073RBT8",
-    "onboard_tools": [
-      "stlink"
-    ],
+    "onboard_tools": ["stlink"],
     "openocd_target": "stm32l0_dual_bank",
     "svd_path": "STM32L073.svd"
   },
@@ -34,21 +30,13 @@
     "libopencm3",
     "zephyr"
   ],
-  "platforms": [
-    "ststm32"
-  ],
+  "platforms": ["ststm32"],
   "name": "iRock 424 v2.4",
   "upload": {
     "maximum_ram_size": 20480,
     "maximum_size": 131072,
     "protocol": "stlink",
-    "protocols": [
-      "jlink",
-      "cmsis-dap",
-      "stlink",
-      "blackmagic",
-      "mbed"
-    ]
+    "protocols": ["jlink", "cmsis-dap", "stlink", "blackmagic", "mbed"]
   },
   "url": "dilocker.com",
   "vendor": "Dilocker Electronics"

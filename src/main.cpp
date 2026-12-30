@@ -104,7 +104,7 @@ void setup()
   String greet = "### Welcome to iRock ###\nYou are running, iRock OS ";
 #define stringer(s) #s
 #define str(s) stringer(s)
-  greet = greet + str(SW_VERSION);
+  greet = greet + FIRMWARE_VERSION;
   char hwName[16] = str(HW_NAME);
   char hwVersion[16] = str(HW_VERSION);
 #undef str

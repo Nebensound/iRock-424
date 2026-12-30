@@ -1,0 +1,30 @@
+#:schema https://raw.githubusercontent.com/Nebensound/pipeline/main/schemas/nebensound-declaration.json
+
+# The declaration of this repository: what it consists of and what the
+# pipeline does with it. Every field is described in
+# https://github.com/Nebensound/pipeline/blob/main/docs/declaration.md
+
+edition = 2
+
+[repo]
+audience = "public"
+minimum-version = "1.1.0"
+
+# The preset platformio-firmware without the check cpp: no test builds this
+# code on a computer yet, so the entries below take it out of that check.
+[repo.pipeline]
+check = ["platformio"]
+build = "platformio"
+publish = ["release-assets"]
+
+[[exclude]]
+path = "src"
+reason = "device code from before the pipeline, no test builds it on a computer yet; the build compiles it for every board"
+
+[[exclude]]
+path = "include"
+reason = "device code from before the pipeline, no test builds it on a computer yet; the build compiles it for every board"
+
+[[exclude]]
+path = "lib"
+reason = "device code from before the pipeline, no test builds it on a computer yet; the build compiles it for every board"
